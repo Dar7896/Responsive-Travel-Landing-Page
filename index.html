@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travlog — Travel Top Destination of the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+      <button class="burger-btn burger-btn--tablet" type="button" aria-label="Open menu">
+        <img src="img/menu.11 1.svg" alt="" width="48" height="48">
+      </button>
+
+      <a href="#" class="logo">
+        <img src="img/Frame 1.svg" alt="Travlog logo" width="142" height="40">
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#" class="nav__link nav__link--active">Home</a></li>
+          <li><a href="#discover" class="nav__link">Discover</a></li>
+          <li><a href="#deals" class="nav__link">Special Deals</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#login" class="btn btn--ghost">Log In</a>
+        <a href="#signup" class="btn btn--primary">Sign Up</a>
+      </div>
+
+      <button class="burger-btn burger-btn--mobile" type="button" aria-label="Open menu">
+        <img src="img/menu.11 1.svg" alt="" width="48" height="48">
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="badge">
+            <span>Explore the world!</span>
+            <span class="badge__icon" aria-hidden="true">
+              <img src="img/work 1.svg" alt="" width="24" height="24">
+            </span>
+          </div>
+
+          <h1 class="hero__title">
+            Travel <span class="text-pink">top destination</span> of the world
+          </h1>
+
+          <p class="hero__subtitle">
+            We always make our customer happy by providing as many choices as possible
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#destinations" class="btn btn--primary btn--shadow">Get Started</a>
+            <a href="#demo" class="btn btn--outline">
+              <span class="btn__play-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#5D50C6">
+                  <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM10 16.5V7.5L16 12L10 16.5Z"/>
+                </svg>
+              </span>
+              <span>Watch Demo</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <img src="img/layer.svg" alt="" class="hero__map-bg" aria-hidden="true">
+
+          <div class="hero__grid">
+            <div class="hero__col">
+              <div class="hero__img-card">
+                <img src="img/Rectangle 1.jpg" alt="Scenic sea view and white architecture">
+              </div>
+              <div class="hero__img-card">
+                <img src="img/Rectangle 2.jpg" alt="Hiker looking at mountain peaks">
+              </div>
+            </div>
+
+            <div class="hero__col hero__col--offset">
+              <div class="hero__img-card hero__img-card--tall">
+                <img src="img/Rectangle 3.jpg" alt="Traveler walking through city street">
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-icon floating-icon--send" aria-hidden="true">
+            <img src="img/send 1.svg" alt="" width="28" height="28">
+          </div>
+          <div class="floating-icon floating-icon--user" aria-hidden="true">
+            <img src="img/Frame 17.svg" alt="" width="126" height="172">
+          </div>
+          <div class="floating-pill">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#FACD49">
+              <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"/>
+            </svg>
+            <span>Top Places</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="decor-triangles" aria-hidden="true">
+        <span></span><span></span>
+        <span></span><span></span>
+        <span></span><span></span>
+        <span></span><span></span>
+        <span></span><span></span>
+        <span></span><span></span>
+      </div>
+    </section>
+
+    <div class="page-wrapper" id="discover">
+      <!-- PARTNERS SECTION -->
+      <section class="partners">
+        <div class="container partners__container">
+          <img src="img/Group.svg" alt="Tripadvisor" class="partners__logo">
+          <img src="img/Group 2.svg" alt="Expedia" class="partners__logo">
+          <img src="img/Group (1).svg" alt="Booking.com" class="partners__logo">
+          <img src="img/Group 9235.svg" alt="Airbnb" class="partners__logo">
+          <img src="img/Group 3.svg" alt="Orbitz" class="partners__logo">
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section class="services">
+        <div class="container services__container">
+          <div class="services__header">
+            <span class="services__subtitle">SERVICES</span>
+            <h2 class="services__title">Our top value categories for you</h2>
+          </div>
+
+          <div class="services__cards">
+            <div class="services__card">
+              <img src="img/destination 1 (1).jpg" alt="Best Tour Guide" class="services__icon">
+              <h3 class="services__card-title">Best Tour Guide</h3>
+              <p class="services__card-text">
+                What looked like a small patch of purple grass, above five feet.
+              </p>
+            </div>
+
+            <div class="services__card services__card--active">
+              <img src="img/booking 1 (2).jpg" alt="Easy Booking" class="services__icon">
+              <h3 class="services__card-title">Easy Booking</h3>
+              <p class="services__card-text">
+                Square, was moving across the sand in their direction.
+              </p>
+            </div>
+
+            <div class="services__card">
+              <img src="img/cloudy 1 (1).jpg" alt="Weather Forecast" class="services__icon">
+              <h3 class="services__card-title">Weather Forecast</h3>
+              <p class="services__card-text">
+                What looked like a small patch of purple grass, above five feet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOP DESTINATION SECTION -->
+      <section class="destinations" id="destinations">
+        <div class="container">
+          <div class="destinations__top">
+            <header class="section-header destinations__header">
+              <p class="section-label">TOP DESTINATION</p>
+              <h2 class="section-title">Explore top destination</h2>
+            </header>
+
+            <div class="slider-controls" aria-label="Destination navigation">
+              <button type="button" class="slider-btn slider-btn--prev" aria-label="Previous">←</button>
+              <button type="button" class="slider-btn slider-btn--next" aria-label="Next">→</button>
+            </div>
+          </div>
+
+          <div class="destinations__grid">
+            <article class="dest-card">
+              <div class="dest-card__img">
+                <img src="img/Rectangle 6.jpg" alt="Paradise Beach, Bantayan Island">
+              </div>
+              <div class="dest-card__body">
+                <div class="dest-card__header">
+                  <h3 class="dest-card__title">Paradise Beach, Bantayan Island</h3>
+                  <span class="dest-card__price">$550.16</span>
+                </div>
+                <p class="dest-card__location">Rome, Italy</p>
+                <p class="dest-card__rating">4.8 <span>★</span></p>
+              </div>
+            </article>
+
+            <article class="dest-card">
+              <div class="dest-card__img">
+                <img src="img/Rectangle 6 (1).jpg" alt="Ocean with full of Colors">
+              </div>
+              <div class="dest-card__body">
+                <div class="dest-card__header">
+                  <h3 class="dest-card__title">Ocean with full of Colors</h3>
+                  <span class="dest-card__price">$20.99</span>
+                </div>
+                <p class="dest-card__location">Maldives</p>
+                <p class="dest-card__rating">4.5 <span>★</span></p>
+              </div>
+            </article>
+
+            <article class="dest-card">
+              <div class="dest-card__img">
+                <img src="img/Rectangle 6 (2).jpg" alt="Mountain View, Above the cloud">
+              </div>
+              <div class="dest-card__body">
+                <div class="dest-card__header">
+                  <h3 class="dest-card__title">Mountain View, Above the cloud</h3>
+                  <span class="dest-card__price">$150.99</span>
+                </div>
+                <p class="dest-card__location">United Arab Emirates</p>
+                <p class="dest-card__rating">5.0 <span>★</span></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- TRAVEL POINT SECTION -->
+    <section class="travel-point">
+      <div class="container travel-point__container">
+        <div class="travel-point__media">
+          <img src="img/Group 9238.jpg" alt="Traveler" class="travel-point__image">
+        </div>
+
+        <div class="travel-point__content">
+          <span class="travel-point__subtitle">TRAVEL POINT</span>
+          <h2 class="travel-point__title">We helping you find your dream location</h2>
+          <p class="travel-point__text">
+            Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC.
+          </p>
+
+          <div class="travel-point__stats">
+            <div class="travel-point__stat-card">
+              <span class="travel-point__stat-number">500+</span>
+              <span class="travel-point__stat-label">Holiday Package</span>
+            </div>
+
+            <div class="travel-point__stat-card">
+              <span class="travel-point__stat-number">100</span>
+              <span class="travel-point__stat-label">Luxury Hotel</span>
+            </div>
+
+            <div class="travel-point__stat-card">
+              <span class="travel-point__stat-number">7</span>
+              <span class="travel-point__stat-label">Premium Airlines</span>
+            </div>
+
+            <div class="travel-point__stat-card">
+              <span class="travel-point__stat-number">2k+</span>
+              <span class="travel-point__stat-label">Happy Customer</span>
+            </div>
+          </div>
+
+          <div class="travel-point__ticket-badge" aria-hidden="true">
+            <img src="img/Frame 50.svg" alt="" width="277" height="353">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES SECTION -->
+    <section class="features">
+      <div class="container features__container">
+        <div class="features__content">
+          <span class="section-label">KEY FEATURES</span>
+          <h2 class="section-title">We offer best services</h2>
+          <p class="section-desc">
+            Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC.
+          </p>
+
+          <ul class="features__list">
+            <li class="feature-item">
+              <div class="feature-item__icon feature-item__icon--orange">
+                <img src="img/location 2.svg" alt="" width="32" height="32">
+              </div>
+              <div>
+                <h3 class="feature-item__title">We offer best services</h3>
+                <p class="feature-item__text">Lorem Ipsum is not simply random text</p>
+              </div>
+            </li>
+
+            <li class="feature-item feature-item--bordered">
+              <div class="feature-item__icon feature-item__icon--yellow">
+                <img src="img/calendar 1.svg" alt="" width="32" height="32">
+              </div>
+              <div>
+                <h3 class="feature-item__title">Schedule your trip</h3>
+                <p class="feature-item__text">It has roots in a piece of classical</p>
+              </div>
+            </li>
+
+            <li class="feature-item">
+              <div class="feature-item__icon feature-item__icon--pink">
+                <img src="img/ticket 1.svg" alt="" width="32" height="32">
+              </div>
+              <div>
+                <h3 class="feature-item__title">Get discounted coupons</h3>
+                <p class="feature-item__text">Lorem Ipsum is not simply random text</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="features__visual">
+          <img src="img/BACKGROUND.jpg" alt="Paradise on Earth church and waterfall collage">
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+      <img src="img/Vector (1).svg" alt="" class="testimonials__wave-bg" aria-hidden="true">
+
+      <div class="container testimonials__container">
+        <span class="section-label">TESTIMONIALS</span>
+        <h2 class="section-title">Trust our clients</h2>
+
+        <div class="testimonial-slider">
+          <button class="slider-btn slider-btn--prev" type="button" aria-label="Previous testimonial">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="testimonial-card">
+            <img src="img/Ellipse 22.jpg" alt="Mark Smith" class="testimonial-card__avatar" width="128" height="128">
+            <p class="testimonial-card__author">
+              <span class="text-orange">Mark Smith</span> / Travel Enthusiast
+            </p>
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC.
+            </blockquote>
+          </div>
+
+          <button class="slider-btn slider-btn--next" type="button" aria-label="Next testimonial">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="testimonial-dots" role="tablist" aria-label="Testimonial slides">
+          <button class="dot" type="button" aria-label="Slide 1"></button>
+          <button class="dot dot--active" type="button" aria-label="Slide 2" aria-current="true"></button>
+          <button class="dot" type="button" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter__box">
+          <img src="img/Graphic_Elements.svg" alt="" class="newsletter__decor" aria-hidden="true">
+
+          <span class="section-label">SUBSCRIBE TO OUR NEWSLETTER</span>
+          <h2 class="newsletter__title">Prepare yourself &amp; let’s explore the beauty of the world</h2>
+
+          <form class="newsletter__form" action="#" method="post">
+            <div class="newsletter__input-wrap">
+              <img src="img/message 1.svg" alt="" width="24" height="24" class="newsletter__mail-icon">
+              <input type="email" placeholder="Your Email" aria-label="Your Email" required>
+            </div>
+            <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <img src="img/OBJECTS.svg" alt="" class="footer__decor" aria-hidden="true">
+
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <img src="img/Frame 1.svg" alt="Travlog logo" width="142" height="40">
+        </a>
+        <p class="footer__desc">
+          Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC.
+        </p>
+        <div class="socials">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.174 2.097 15.943 2 14.643 2C11.928 2 10 3.657 10 6.7V9.5H7V13.5H10V22H14V13.5Z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6C21.69 6.35 20.86 6.58 20 6.69C20.88 6.16 21.56 5.32 21.88 4.31C21.05 4.81 20.13 5.16 19.16 5.36C18.37 4.5 17.26 4 16 4C13.65 4 11.73 5.92 11.73 8.29C11.73 8.63 11.77 8.96 11.84 9.27C8.28 9.09 5.11 7.38 3 4.79C2.63 5.42 2.42 6.16 2.42 6.94C2.42 8.43 3.17 9.75 4.33 10.5C3.62 10.5 2.96 10.3 2.38 10V10.05C2.38 12.15 3.86 13.88 5.82 14.28C5.46 14.38 5.08 14.43 4.69 14.43C4.42 14.43 4.15 14.4 3.89 14.35C4.43 16.06 6 17.3 7.89 17.33C6.43 18.48 4.58 19.16 2.56 19.16C2.22 19.16 1.88 19.14 1.54 19.1C3.44 20.32 5.7 21.04 8.12 21.04C16 21.04 20.33 14.46 20.33 8.79C20.33 8.6 20.33 8.42 20.32 8.23C21.16 7.63 21.88 6.87 22.46 6Z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163C15.204 2.163 15.584 2.175 16.85 2.233C20.102 2.381 21.621 3.924 21.769 7.152C21.827 8.417 21.838 8.797 21.838 12.001C21.838 15.206 21.826 15.585 21.769 16.85C21.62 20.075 20.105 21.621 16.85 21.769C15.584 21.827 15.206 21.839 12 21.839C8.796 21.839 8.416 21.827 7.151 21.769C3.891 21.62 2.38 20.07 2.232 16.849C2.174 15.584 2.162 15.205 2.162 12C2.162 8.796 2.175 8.417 2.232 7.151C2.381 3.924 3.896 2.38 7.151 2.232C8.417 2.175 8.796 2.163 12 2.163ZM12 0C8.741 0 8.333 0.014 7.053 0.072C2.695 0.272 0.273 2.69 0.073 7.052C0.014 8.333 0 8.741 0 12C0 15.259 0.014 15.668 0.072 16.948C0.272 21.306 2.69 23.728 7.052 23.928C8.333 23.986 8.741 24 12 24C15.259 24 15.668 23.986 16.948 23.928C21.302 23.728 23.73 21.31 23.927 16.948C23.986 15.668 24 15.259 24 12C24 8.741 23.986 8.333 23.928 7.053C23.732 2.699 21.311 0.273 16.949 0.073C15.668 0.014 15.259 0 12 0ZM12 5.838C8.597 5.838 5.838 8.597 5.838 12C5.838 15.403 8.597 18.163 12 18.163C15.403 18.163 18.162 15.404 18.162 12C18.162 8.597 15.403 5.838 12 5.838ZM12 16C9.791 16 8 14.21 8 12C8 9.791 9.791 8 12 8C14.209 8 16 9.791 16 12C16 14.21 14.209 16 12 16ZM18.406 4.155C17.61 4.155 16.965 4.8 16.965 5.595C16.965 6.39 17.61 7.035 18.406 7.035C19.201 7.035 19.845 6.39 19.845 5.595C19.845 4.8 19.201 4.155 18.406 4.155Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__columns">
+        <details class="footer__col" open>
+          <summary class="footer__heading">Company</summary>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Career</a></li>
+            <li><a href="#">Mobile</a></li>
+          </ul>
+        </details>
+
+        <details class="footer__col" open>
+          <summary class="footer__heading">Contact</summary>
+          <ul class="footer__links">
+            <li><a href="#">Why Travlog?</a></li>
+            <li><a href="#">Partner with us</a></li>
+            <li><a href="#">FAQ’s</a></li>
+           <li><a href="#">Blog</a></li>
+          </ul>
+        </details>
+
+        <details class="footer__col" open>
+          <summary class="footer__heading">Meet Us</summary>
+          <ul class="footer__links">
+            <li><a href="tel:+0092123456789">+00 92 1234 56789</a></li>
+            <li><a href="mailto:info@travlog.com">info@travlog.com</a></li>
+            <li>
+              <address class="footer__address">205. R Street, New York<br>BD23200</address>
+            </li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const footerCols = document.querySelectorAll('.footer__col');
+    function syncFooterAccordion() {
+      const isMobile = window.innerWidth <= 767;
+      footerCols.forEach(col => {
+        if (isMobile) col.removeAttribute('open');
+        else col.setAttribute('open', '');
+      });
+    }
+    syncFooterAccordion();
+    window.addEventListener('resize', syncFooterAccordion);
+  </script>
+</body>
+</html>
